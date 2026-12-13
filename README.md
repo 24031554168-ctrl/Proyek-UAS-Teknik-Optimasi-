@@ -41,7 +41,7 @@ Perbandingan dilakukan berdasarkan nilai objektif, kelayakan jadwal, waktu kompu
 ```text
 Proyek-UAS-Teknik-Optimasi/
 │
-├── Kelompok_11_Lalilil_Hidayanti_Kode_2024D.ipynb
+├── Notebook_UAS.ipynb
 ├── utils_bersama.py
 │
 ├── Dataset/
@@ -52,17 +52,9 @@ Proyek-UAS-Teknik-Optimasi/
 │   ├── yor-f-83.crs
 │   └── yor-f-83.stu
 │
-├── Hasil_Preprocessing/
-│   ├── conflict_pairs_*.csv
-│   ├── matriks_konflik_*.csv
-│   ├── matriks_konflik_*.npy
-│   └── metadata_*.json
-│
 ├── Hasil_Eksperimen/
-│   ├── MILP/
-│   ├── GA/
-│   ├── Subinstans/
-│   └── Evaluasi/
+│
+├── Hasil_Preprocessing/
 │
 └── README.md
 ```

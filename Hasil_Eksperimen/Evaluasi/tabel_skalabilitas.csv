@@ -1,0 +1,4 @@
+instans,E,T,ukuran_ExT,MILP_waktu_total,GA_waktu_total,MILP_waktu_perbaikan_terakhir,GA_waktu_perbaikan_terakhir,MILP_gap_persen
+hec-s-92,81,18,1458,300.79,300.00700000000006,13.6,174.4132345676422,100.0
+sta-f-83,139,13,1807,300.08,300.005,,110.09935879707336,100.0
+yor-f-83,181,21,3801,300.47,300.011,0.0,203.79120602607728,100.0

@@ -32,6 +32,8 @@ Perbandingan dilakukan berdasarkan hasil penjadwalan, nilai objektif, kelayakan 
 Proyek-UAS-Teknik-Optimasi/
 │
 ├── Notebook_UAS.ipynb
+├── utils_bersama.py
+│
 ├── Dataset/
 │   ├── hec-s-92.crs
 │   ├── hec-s-92.stu
@@ -41,10 +43,6 @@ Proyek-UAS-Teknik-Optimasi/
 │   └── yor-f-83.stu
 │
 ├── Hasil_Eksperimen/
-│   ├── MILP/
-│   ├── GA/
-│   ├── Subinstans/
-│   └── Evaluasi/
 │
 ├── Hasil_Preprocessing/
 │

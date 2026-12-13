@@ -1,0 +1,4 @@
+instans,metode,seed,nilai_objektif_solver,waktu_detik,status,gap,file_jadwal
+sta-f-83,MILP,0,162.37152209492635,300.08,layak_waktu_habis,1.0,jadwal_sta-f-83_MILP_s0.json
+hec-s-92,MILP,0,12.416932341480695,300.79,layak_waktu_habis,1.0,jadwal_hec-s-92_MILP_s0.json
+yor-f-83,MILP,0,45.4442082890542,300.47,layak_waktu_habis,1.0,jadwal_yor-f-83_MILP_s0.json

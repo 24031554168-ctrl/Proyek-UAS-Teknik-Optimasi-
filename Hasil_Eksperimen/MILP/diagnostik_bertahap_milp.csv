@@ -1,0 +1,7 @@
+instans,batas_waktu,status,nilai_objektif_solver,bound,gap,waktu_detik
+sta-f-83,60,layak_waktu_habis,162.37152209492635,0.0,1.0,60.81
+sta-f-83,120,layak_waktu_habis,162.37152209492635,0.0,1.0,120.06
+hec-s-92,60,layak_waktu_habis,12.416932341480695,0.0,1.0,60.09
+hec-s-92,120,layak_waktu_habis,12.416932341480695,0.0,1.0,121.4
+yor-f-83,60,layak_waktu_habis,45.4442082890542,0.0,1.0,62.61
+yor-f-83,120,layak_waktu_habis,45.4442082890542,0.0,1.0,120.66

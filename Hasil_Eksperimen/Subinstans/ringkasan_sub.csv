@@ -1,0 +1,10 @@
+instans,instans_asal,E,N,rujukan,jenis_rujukan,status_dasar,waktu_dasar,status_ketat,waktu_ketat,GA_rata_rata,GA_terbaik,gap_GA_rata_persen,gap_GA_terbaik_persen
+hec-s-92-sub15,hec-s-92,15,1636,0.0611246943765281,terbaik yang diketahui,layak_waktu_habis,60.0,layak_waktu_habis,60.0,0.069682151589242,0.0623471882640586,13.999999999999943,1.9999999999998963
+hec-s-92-sub25,hec-s-92,25,2066,0.4152952565343659,terbaik yang diketahui,layak_waktu_habis,60.0,layak_waktu_habis,60.0,0.455082284607938,0.4152952565343659,9.580419580419575,0.0
+hec-s-92-sub40,hec-s-92,40,2510,0.902390438247012,terbaik yang diketahui,layak_waktu_habis,60.1,layak_waktu_habis,60.0,1.0164940239043827,0.902390438247012,12.644591611479045,0.0
+sta-f-83-sub15,sta-f-83,15,521,0.0,optimal terbukti,optimal,0.1,optimal,0.1,0.0,0.0,,
+sta-f-83-sub25,sta-f-83,25,604,0.347682119205298,terbaik yang diketahui,layak_waktu_habis,60.0,layak_waktu_habis,60.0,0.3632450331125827,0.347682119205298,4.476190476190458,0.0
+sta-f-83-sub40,sta-f-83,40,610,6.642622950819672,terbaik yang diketahui,layak_waktu_habis,60.1,layak_waktu_habis,60.0,6.693114754098362,6.642622950819672,0.7601184600197634,0.0
+yor-f-83-sub15,yor-f-83,15,452,0.0,optimal terbukti,optimal,0.1,optimal,0.1,0.0,0.0,,
+yor-f-83-sub25,yor-f-83,25,578,0.2058823529411765,terbaik yang diketahui,layak_waktu_habis,60.0,layak_waktu_habis,60.0,0.2474048442906574,0.2110726643598615,20.168067226890727,2.521008403361289
+yor-f-83-sub40,yor-f-83,40,791,0.7914032869785083,terbaik yang diketahui,layak_waktu_habis,60.0,layak_waktu_habis,60.1,0.8882427307206069,0.7914032869785083,12.236421725239618,0.0
